@@ -1,0 +1,19 @@
+What is Naive Bayes (simple language)
+
+> “Naive Bayes ek probability-based algorithm hai, jisme hum check karte hai ki kaunse word spam/ham messages me zyada aate hain”.
+
+
+
+Example:
+
+“free”, “win”, “prize” → spam me zyada aayega
+
+“meeting”, “assignment”, “class” → normal messages me zyada
+
+
+Algorithm ye check karta hai:
+
+P(spam | message text)
+P(ham | message text)
+
+Jisme probability jyada hogi, woh result.
